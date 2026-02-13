@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-950 text-cream-100 font-sans antialiased overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-cream-50;
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-900;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-maroon-800 rounded-full hover:bg-maroon-700 transition-colors;
+  }
+
+  /* Selection Color */
+  ::selection {
+    @apply bg-maroon-900 text-gold-300;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-maroon-800 to-maroon-700 text-cream-50 hover:from-maroon-700 hover:to-maroon-600 transition-all duration-300 shadow-lg shadow-maroon-900/50;
+  }
+  
+  .glass-card {
+    @apply bg-dark-900/40 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+  
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gold-200 via-gold-400 to-gold-200 bg-[length:200%_auto] animate-pulse;
+  }
+}
